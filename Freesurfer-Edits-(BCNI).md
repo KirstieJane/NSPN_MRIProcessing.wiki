@@ -12,7 +12,6 @@ Step two: Update the google drive document
 
 Step three: Copy that subject's data into your workspace
 
-
 ```rsync -avrtu /work/imagingG/NSPN/data_ready/1.0-preprocessed/*/SURFER/*/${nspn_id} /work/imagingG/NSPN/workspaces/$USER/FREESURFER_EDITS/```
 
 While Freesurfer surface reconstructions are generally very good, they often experience errors along the inferior aspects of the temporal and orbitofrontal cortices.
