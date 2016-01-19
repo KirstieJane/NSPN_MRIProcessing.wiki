@@ -47,16 +47,15 @@ Start by setting a few useful variables so your work goes more smoothly
 
 * Open up the T1.mgz, brainmask.mgz and wm.mgz volumes, and overlay the left and right pial and white matter surfaces in freeview:
 
-        freeview -v ${SUBJECTS_DIR}/MRI0/mri/T1.mgz \
-                    ${SUBJECTS_DIR}/MRI0/mri/brainmask.mgz \
-                    ${SUBJECTS_DIR}/MRI0/mri/wm.mgz:colormap=heat:opacity=0.4 \
-                 -f ${SUBJECTS_DIR}/MRI0/surf/lh.white:edgecolor=yellow \
-                    ${SUBJECTS_DIR}/MRI0/surf/lh.pial:edgecolor=red \
-                    ${SUBJECTS_DIR}/MRI0/surf/rh.white:edgecolor=yellow \
-                    ${SUBJECTS_DIR}/MRI0/surf/rh.pial:edgecolor=red \
-                    ${SUBJECTS_DIR}/MRI0/surf/lh.inflated:visible=0 \
-                    ${SUBJECTS_DIR}/MRI0/surf/rh.inflated:visible=0 
-
+        freeview -v ${SUBJECTS_DIR}/mri/T1.mgz \
+                    ${SUBJECTS_DIR}/mri/brainmask.mgz \
+                    ${SUBJECTS_DIR}/mri/wm.mgz:colormap=heat:opacity=0.4 \
+                 -f ${SUBJECTS_DIR}/surf/lh.white:edgecolor=yellow \
+                    ${SUBJECTS_DIR}/surf/lh.pial:edgecolor=red \
+                    ${SUBJECTS_DIR}/surf/rh.white:edgecolor=yellow \
+                    ${SUBJECTS_DIR}/surf/rh.pial:edgecolor=red \
+                    ${SUBJECTS_DIR}/surf/lh.inflated:visible=0 \
+                    ${SUBJECTS_DIR}/surf/rh.inflated:visible=0 
 
 ### Edit the brainmask, wm volume and add control points
 
