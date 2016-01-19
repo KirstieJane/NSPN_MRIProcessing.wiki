@@ -1,3 +1,6 @@
+If you haven't already connected to a VNC server session then you'll need to follow the instructions here:
+https://wiki.cam.ac.uk/bmuwiki/Setting_up_a_VNC_connection
+
 While Freesurfer surface reconstructions are generally very good, they often experience errors along the inferior aspects of the temporal and orbitofrontal cortices.
 
 There are two main steps to fixing these errors:
