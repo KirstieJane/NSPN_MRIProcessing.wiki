@@ -33,14 +33,14 @@ These instructions are for if you're using the BCNI for your edits. However, if 
 
 Start by setting a few useful variables so your work goes more smoothly
 
-    # Save the nspnID as sub
-    sub=12345
+    # Save the timepoint as occ
+    occ=baseline
 
     # Print the nspnID to screen
-    echo SUB: ${sub}
+    echo SUB: ${sub} OCC: ${occ}
 
     # Set the SUBJECTS_DIR variable
-    SUBJECTS_DIR=/work/imagingG/NSPN/workspaces/kw401/UCHANGE/COMPLETE_DEV_FREESURFER/SUB_DATA/${sub}/SURFER/
+    SUBJECTS_DIR=/work/imagingG/NSPN/workspaces/$USER/FREESURFER_EDITS/${nspn_id}/${occ}/
 
 
 ### Open up the data in Freeview
