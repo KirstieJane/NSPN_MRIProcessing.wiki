@@ -12,9 +12,14 @@ Step two: Update the google drive document with the subject that you're going to
 
 Step three: Copy that subject's data into your workspace
 
+First: set the ```nspn_id``` variable with your chosen subject ID
+
     nspn_id=12345
 
-    rsync -avrtu /work/imagingG/NSPN/data_ready/1.0-preprocessed/*/SURFER/*/${nspn_id} /work/imagingG/NSPN/workspaces/$USER/FREESURFER_EDITS/
+Next: Copy over the data
+
+    rsync -avrtu /work/imagingG/NSPN/data_ready/1.0-preprocessed/*/SURFER/*/${nspn_id} \
+                 /work/imagingG/NSPN/workspaces/$USER/FREESURFER_EDITS/
 
 While Freesurfer surface reconstructions are generally very good, they often experience errors along the inferior aspects of the temporal and orbitofrontal cortices.
 
