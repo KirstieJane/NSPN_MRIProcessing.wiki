@@ -6,11 +6,13 @@ Step one: Change into your NSPN workspace
 For example:
 ```cd /work/imagingG/NSPN/workspaces/ab123/FREESURFER_EDITS```
 
-Step two: Update the google drive document
+Step two: Update the google drive document with the subject that you're going to edit
 
 [Here is the link](https://docs.google.com/spreadsheets/d/1M4eOzyx7ttdaht_OsenujQ9rfL-16VElN-aPbeHJG0w/edit?usp=sharing)
 
 Step three: Copy that subject's data into your workspace
+
+```nspn_id=12345```
 
 ```rsync -avrtu /work/imagingG/NSPN/data_ready/1.0-preprocessed/*/SURFER/*/${nspn_id} /work/imagingG/NSPN/workspaces/$USER/FREESURFER_EDITS/```
 
