@@ -6,6 +6,11 @@ Step one: Change into your NSPN workspace
 For example:
 ```cd /work/imagingG/NSPN/workspaces/ab123/FREESURFER_EDITS```
 
+Step two: Update the google drive document
+
+[Here is the link](https://docs.google.com/spreadsheets/d/1M4eOzyx7ttdaht_OsenujQ9rfL-16VElN-aPbeHJG0w/edit?usp=sharing)
+
+
 While Freesurfer surface reconstructions are generally very good, they often experience errors along the inferior aspects of the temporal and orbitofrontal cortices.
 
 There are two main steps to fixing these errors:
