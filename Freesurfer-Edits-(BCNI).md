@@ -4,7 +4,7 @@ https://wiki.cam.ac.uk/bmuwiki/Setting_up_a_VNC_connection
 Step one: Change into your NSPN workspace
 
 For example:
-```cd /work/imagingG/NSPN/workspaces/ab123```
+```cd /work/imagingG/NSPN/workspaces/ab123/FREESURFER_EDITS```
 
 While Freesurfer surface reconstructions are generally very good, they often experience errors along the inferior aspects of the temporal and orbitofrontal cortices.
 
