@@ -2,7 +2,7 @@
 
 [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/) is free software that allows you to connect to remote computers. You can download it from [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html). Install it on your computer.
 
-[VNC Viewer](https://www.realvnc.com/) is free software that allows you to visualise your connection to a remote computer. So instead of simply having a [command line interface](https://en.wikipedia.org/wiki/Command-line_interface) you can have a [graphical user interface (GUI)](https://en.wikipedia.org/wiki/Graphical_user_interface). You can download it from [here](https://www.realvnc.com/download/viewer/). Install it on your computer.
+[VNC Viewer](https://www.realvnc.com/) is free software that allows you to visualise your connection to a remote computer. So instead of simply having a [command line interface](https://en.wikipedia.org/wiki/Command-line_interface) you can have a [graphical user interface (GUI)](https://en.wikipedia.org/wiki/Graphical_user_interface). You can download it from [here](https://www.realvnc.com/download/viewer/). You'll have to fill in a bunch of information about yourself. Don't worry - I've never received any spam from them, and it is a pretty kick ass free piece of software! Once downloaded, install VNC Viewer on your computer.
 
 ## Connect to iron
 
