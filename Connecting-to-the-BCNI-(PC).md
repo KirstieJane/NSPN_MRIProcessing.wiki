@@ -36,3 +36,15 @@ Boom, you're done. You're now connected to ```bcni14```.
 
 VNC stands for [Virtual Network Computing](https://en.wikipedia.org/wiki/Virtual_Network_Computing) and if we have a session active we are able to interact with the remote computer (```bcni14```) in more complex ways than just by typing commands into the command line.
 
+* First, check to see if you have any VNC server sessions running already by typing ```vncserver -list```
+
+* If you already have a VNC server session running then write down the display number, which will be at the end of the address that looks like ```bcni14.psychol.cam.ac.uk:13``` and will start with a colon (`:`) followed by a two digit number between 1 and 20 (approx). (In this example it's ```:13```.)
+
+* If you don't have a VNC server session running then type ```vncserver -depth 24 -geometry 1550x1050```.
+
+_Note that the geometry here is the width and depth of the screen that you'll connect to. You should fiddle around with those numbers in order to get the best size of window for your computer. For example ```1550x1050``` works well for my desktop but ```1550x800``` works better for my laptop. Pick the right geometry for you and use that one. (See the note on how to kill VNC server sessions below.)_
+
+* Now if you type ```vncserver -list``` you'll get your VNC server session number as described above.
+
+
+* 
