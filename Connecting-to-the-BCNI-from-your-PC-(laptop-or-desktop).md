@@ -26,7 +26,9 @@ There are six BCNI computers: ```bcni11```, ```bcni12```, ```bcni13```, ```bcni1
 
 _At the time of writing this is not actually true: ```bcni13-16``` have been upgraded but ```bcni11``` and ```bcni12``` have not. So actually, it would be best to pick one of ```bcni13-16``` rather than the old versions. At some point the other two will be upgraded and then I'll try to remember to remove this notice!_
 
-* From inside the terminal window that you've opened in the previous step **type** ```ssh bcni14``` and enter your password when asked.
+* **Connect to the bcni unit** from inside the terminal window that you've opened in the previous step by typing ```ssh bcni14```.
+
+* **Enter your password** when asked.
 
 Boom, you're done. You're now connected to ```bcni14```.
 
@@ -38,13 +40,13 @@ VNC stands for [Virtual Network Computing](https://en.wikipedia.org/wiki/Virtual
 
 * If you already have a VNC server session running then **write down the display number**, which will be at the end of the address that looks like ```bcni14.psychol.cam.ac.uk:13``` and will start with a colon (`:`) followed by a two digit number between 1 and 20 (approx). (In this example it's ```:13```.)
 
-* If you don't have a VNC server session running then **type** ```vncserver -depth 24 -geometry 1550x1050```.
+* If you don't have a VNC server session running then **start a VNC server session** by typing ```vncserver -depth 24 -geometry 1550x1050```.
 
 _Note that the geometry here is the width and depth of the screen that you'll connect to. You should fiddle around with those numbers in order to get the best size of window for your computer. For example ```1550x1050``` works well for my desktop but ```1550x800``` works better for my laptop. Pick the right geometry for you and use that one. (See the note on how to kill VNC server sessions below.)_
 
 * Now if you type ```vncserver -list``` you'll **get your VNC server session number** as described above.
 
-* If you want to kill the vncserver session (maybe because it's acting up or because you want to change the geometry etc) then you can type ```vncserver -kill :13``` (but remembering to replace ```:13``` with your session number). Then you can start the process again, maybe on a different bcni machine (eg: ```bcni15``` rather than ```bcni14```) or with a different geometry or maybe just keeping everything the same but letting the system have a fresh start at the connection (basically just turning it off and then turning it back on again.)
+If you want to kill the vncserver session (maybe because it's acting up or because you want to change the geometry etc) then you can type ```vncserver -kill :13``` (but remembering to replace ```:13``` with your session number). Then you can start the process again, maybe on a different bcni machine (eg: ```bcni15``` rather than ```bcni14```) or with a different geometry or maybe just keeping everything the same but letting the system have a fresh start at the connection (basically just turning it off and then turning it back on again.)
 
 ## Tunneling from Putty to your VNC session
 
@@ -56,15 +58,15 @@ This sounds complicated but it really isn't a big deal. Basically this is going 
 
 * **Look down** the left hand column until you see an option called ```SSH```. Click the ```+``` sign and then click ```Tunnels```.
 
-* **Type** ```5901``` in the ```Source port``` box and ```bcni14:5913``` in the ```Destination``` box. Remembering of course to replace ```bcni14``` with the bcni computer that you've connected to (eg: ```bcni15```) and ```13``` with **your** vnc session number, which we wrote down in the previous section.
+* **Enter your VNC session information** by typing ```5901``` in the ```Source port``` box and ```bcni14:5913``` in the ```Destination``` box. Remembering of course to replace ```bcni14``` with the bcni computer that you've connected to (eg: ```bcni15```) and ```13``` with **_your_** vnc session number, which we wrote down in the previous section.
 
-* **Click** ```Add```
+* **Add** that information by clicking ```Add```
 
 * **Scroll back up** the left hand menu and click on ```Session```. 
 
-* **Click** ```Save``` next to your saved session.
+* **Save this information** by clicking ```Save``` next to your saved session.
 
-* **Click** ```Open``` and enter your password as before.
+* **Connect to iron again** by clicking ```Open``` and enter your password as before.
 
 ## Open your VNC session
 
@@ -75,7 +77,6 @@ We're now ready to actually open our VNC session.
 * **Connect** to the VNC session by clicking ```Connect```.
 
 Boom, you're done! You can now interact as though you were actually sitting at the bcni computer.
-
 
 ## Some important notes
 
