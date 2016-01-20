@@ -1,5 +1,3 @@
-# Connecting to the BCNI from your PC (laptop or desktop)
-
 ## Install Putty & VNC Viewer
 
 [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/) is free software that allows you to connect to remote computers. You can download it from [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html). Install it on your computer.
