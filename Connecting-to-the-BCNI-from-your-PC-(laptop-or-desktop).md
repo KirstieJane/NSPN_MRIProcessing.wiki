@@ -16,6 +16,8 @@
 
 * **Click** ```Open```
 
+* You may be asked to accept a certificate and trust this host. Go ahead and **click** ```Yes```. The BCNI is trustworthy. You should only see this pop up box when you're first setting up your connection through Putty.
+
 * In the window that pops open, **enter your password**.
 
 _Note that linux systems don't show how many characters you have typed as your password! So although it looks like nothing is being entered, don't worry, what you type is being recorded. Just type it all in then press enter._
