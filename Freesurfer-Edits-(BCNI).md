@@ -2,8 +2,7 @@ If you haven't already connected to a VNC server session then you'll need to fol
 
 ### Step one: Change into your NSPN workspace
 
-For example:
-```cd /work/imagingG/NSPN/workspaces/ab123/FREESURFER_EDITS```
+    cd /work/imagingG/NSPN/workspaces/${USER}/FREESURFER_EDITS```
 
 ### Step two: Update the google drive document with the subject that you're going to edit
 
@@ -23,8 +22,7 @@ Next: Copy over the data
 
     # This command you can just copy and paste!
     rsync -avrtu /work/imagingG/NSPN/data_ready/1.0-preprocessed/*/SURFER/*/${nspn_id} \
-                 /work/imagingG/NSPN/workspaces/$USER/FREESURFER_EDITS/
-
+                 /work/imagingG/NSPN/workspaces/${USER}/FREESURFER_EDITS/
 
 ### Step four: Take a look at the data
 
@@ -99,6 +97,13 @@ If you need to you can view the control points along with all the other surfaces
     chown ${USER}:nspn ${SUBJECTS_DIR}/mri/brainmask.mgz
     chown ${USER}:nspn ${SUBJECTS_DIR}/tmp/control.dat
 
-### Step seven: Update the google drive document
+### Step seven: Sync your files back again
+
+    # This command you can just copy and paste!
+    target_dir=/work/imagingG/NSPN/data_ready/1.1-FSeditingUnderway/
+    rsync -avrtu /work/imagingG/NSPN/workspaces/${USER}/FREESURFER_EDITS/ \
+                 /work/imagingG/NSPN/data_ready/1.1-editingUnderway/*/SURFER/*/${nspn_id}
+
+### Step eight: Update the google drive document
 
 [Here is the link again](https://docs.google.com/spreadsheets/d/1M4eOzyx7ttdaht_OsenujQ9rfL-16VElN-aPbeHJG0w/edit?usp=sharing)
