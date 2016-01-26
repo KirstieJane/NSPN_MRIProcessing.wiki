@@ -1,20 +1,21 @@
 If you haven't already connected to a VNC server session then you'll need to follow the instructions provided [here](https://github.com/KirstieJane/NSPN_MRIProcessing/wiki/Connecting-to-the-BCNI-from-your-PC-%28laptop-or-desktop%29) if you're on a PC and [here](https://wiki.cam.ac.uk/bmuwiki/Setting_up_a_VNC_connection) if you're on a mac.
 
-## Step one: Change into your NSPN workspace
+### Step one: Change into your NSPN workspace
 
 For example:
 ```cd /work/imagingG/NSPN/workspaces/ab123/FREESURFER_EDITS```
 
-## Step two: Update the google drive document with the subject that you're going to edit
+### Step two: Update the google drive document with the subject that you're going to edit
 
 [Here is the link](https://docs.google.com/spreadsheets/d/1M4eOzyx7ttdaht_OsenujQ9rfL-16VElN-aPbeHJG0w/edit?usp=sharing)
 
-## Step three: Copy that subject's data into your workspace
+### Step three: Copy that subject's data into your workspace
 
 First: set the ```nspn_id``` variable with your chosen subject ID and the ```occ``` variable with the timepoint at which they were scanned
 
 This means you should *not* copy and paste the following code, you should type it in and replace the id values and the occ values with those on the [google drive spreadsheet](https://docs.google.com/spreadsheets/d/1M4eOzyx7ttdaht_OsenujQ9rfL-16VElN-aPbeHJG0w/edit?usp=sharing).
     
+    # Don't copy and paste this! Write your own!
     nspn_id=12345
     occ=baseline
 
@@ -25,7 +26,7 @@ Next: Copy over the data
                  /work/imagingG/NSPN/workspaces/$USER/FREESURFER_EDITS/
 
 
-## Step four: Take a look at the data
+### Step four: Take a look at the data
 
 While Freesurfer surface reconstructions are generally very good, they often experience errors along the inferior aspects of the temporal and orbitofrontal cortices.
 
@@ -48,7 +49,7 @@ Open up the T1.mgz, brainmask.mgz and wm.mgz volumes, and overlay the left and r
                 ${SUBJECTS_DIR}/surf/lh.inflated:visible=0 \
                 ${SUBJECTS_DIR}/surf/rh.inflated:visible=0 
 
-## Step five: Edit the wm volume and add control points as necessary
+### Step five: Edit the wm volume and add control points as necessary
 
 We're going to conduct these two edits at the same time as they affect different regions within the brain:
 
@@ -91,13 +92,13 @@ If you need to you can view the control points along with all the other surfaces
                 ${SUBJECTS_DIR}/surf/rh.inflated:visible=0 \
              -c ${SUBJECTS_DIR}/tmp/control.dat
 
-## Step six: Change the ownership for the files you've edited
+### Step six: Change the ownership for the files you've edited
 
     # You can copy and paste this command
     chown ${USER}:nspn ${SUBJECTS_DIR}/mri/wm.mgz
     chown ${USER}:nspn ${SUBJECTS_DIR}/mri/brainmask.mgz
     chown ${USER}:nspn ${SUBJECTS_DIR}/tmp/control.dat
 
-## Step seven: Update the google drive document
+### Step seven: Update the google drive document
 
 [Here is the link again](https://docs.google.com/spreadsheets/d/1M4eOzyx7ttdaht_OsenujQ9rfL-16VElN-aPbeHJG0w/edit?usp=sharing)
