@@ -2,7 +2,7 @@ This is a very incomplete list! Please suggest additions.
 
 #### Summary list
 
-* `finger`: user information lookup program ([manual](http://linux.die.net/man/1/finger))
+* `finger`: user information lookup program ([more detail](#finger), [manual](http://linux.die.net/man/1/finger))
 
 
 #### Finger
